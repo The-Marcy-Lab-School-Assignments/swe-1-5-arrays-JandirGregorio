@@ -44,7 +44,7 @@ const newArrayFullOf = (value, numOfValue) => {
  */
 const insertIntoMiddle = (arr, value) => {
   const middleIndex = Math.floor(arr.length/2); // convert it to an integer with Math.floor()
-  // splice(whereToAdd, qtyToAdd, value)
+  // splice(whereToAdd, qtyToDelete, value) qtyToDelete is zero as we're only inserting an element and not removing it
   arr.splice(middleIndex, 0, value);
 };
 
