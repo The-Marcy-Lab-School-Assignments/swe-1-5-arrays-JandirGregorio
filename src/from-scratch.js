@@ -76,7 +76,7 @@ const isRightIndex = (arr, value, index) => {
  * @returns {array} All the numbers rounded down
  */
 const roundAllNumsDown = (arr) => {
-  const newArr = [];
+  const newArr = [...arr];
   for(let i = 0; i < arr.length; i++){
     newArr[i] = Math.floor(arr[i]);
   }
@@ -106,7 +106,7 @@ const getAllYCoordinates = (arrOfCords) => {
   Therefore, to access that coordinate, we can use [x][1]. x is the changing variable 
    */
   const newArr = [];
-  for(let x = 0; x < arrOfCords.length; x++){
+  for(let x = 0; x < arrOfCords.length; x++){ //[1, 2, 3]
     newArr[x] = arrOfCords[x][1];
   }
   return newArr;
