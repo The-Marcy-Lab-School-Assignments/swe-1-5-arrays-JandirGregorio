@@ -1,14 +1,18 @@
-const uppercaseAll = (word1, word2, word3) => {
-  return [
-    word1.toUpperCase(),
-    word2.toUpperCase(),
-    word3.toUpperCase(),
-  ];
+const uppercaseAll = (...theWords) => {
+  /*
+  if(theWords.length === 0){
+    return [];
+  }
+  const capWords = theWords.join(" ").toUpperCase();
+  const capArray = capWords.split(" ");
+  return capArray;
+  */
+  const upperCaseWords = theWords.map((word) => word.toUpperCase());
+  return upperCaseWords;
 };
 
 const destructureCoordinates = (coordinates) => {
-  const x = coordinates[0];
-  const y = coordinates[1];
+  const [x, y] = coordinates;
   return `X is: ${x}, Y is: ${y}`; // no touching this line!
 };
 
